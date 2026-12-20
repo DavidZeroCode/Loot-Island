@@ -1,0 +1,4 @@
+repository "Loot Island/Loot Island@6872792691195@cloud"
+  path "/"
+    br "/main"
+    co "/main"
